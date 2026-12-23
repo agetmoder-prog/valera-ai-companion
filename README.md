@@ -24,6 +24,12 @@ Valera — експериментальний мод-помічник для Min
 
 ## Журнал розробки
 
+### 0.9.29-test · 23 грудня 2026
+- Виправлено збереження перевірених маршрутів на Windows із розділенням пам’яті між світами.
+- Пройдено 13 наборів програмних перевірок, включно з повторним запуском процесу, ізоляцією даних і відхиленням пошкоджених записів.
+- **Підтверджено в одиночному Minecraft:** Валера записав маршрут, повністю перезапустив клієнт і повторно перевірив усі три збережені переходи на шляху до цілі. Здоров’я залишилося повним.
+- Серверна пам’ять та адаптивний посів ще потребують окремих випробувань.
+
 ### 0.9.28-test · 23 грудня 2026
 - Після відмови короткого маршруту Валера може шукати довший безпечний обхід, зберігаючи початкову ціль.
 - Пройдено 12 наборів програмних тестів, включно із синтетичними обходами до 12 переходів.
@@ -62,6 +68,7 @@ Valera — експериментальний мод-помічник для Min
 **Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
 
 ### Development log
+- **0.9.29-test:** fixed persistent route storage on Windows, with isolated world identities. Thirteen software test suites passed. A private Minecraft world test confirmed that Valera saved a route, fully restarted the client, and revalidated all three historical steps while reaching the goal at full health. Multiplayer persistence and adaptive planting are not yet validated.
 - **0.9.28-test:** bounded safe detour search after a failed short route, retaining the original goal. Twelve software test suites passed (including synthetic detours up to twelve steps). In a private Minecraft world: a known route and full farm cycle passed—six harvests, six replants, thirteen items stored, full health, no unverified actions. Persistent route memory is still being corrected.
 - **0.9.27-test:** premature navigation cancellation addressed; a local farm cycle completed with one unverified action.
 - **0.9.26-test:** prototype persistent route memory, food supply, task recovery and farm fixes; reduced unnecessary retries. Gameplay validation continues.
@@ -79,6 +86,7 @@ Compatibility with individual mods is being tested. No universal compatibility i
 **Статус:** активная разработка, закрытые испытания. Этот репозиторий содержит только журнал разработки; скачивание мода и исходный код пока недоступны.
 
 ### Журнал изменений
+- **0.9.29-test:** исправлено постоянное хранение маршрутов на Windows с разделением памяти миров. Пройдены 13 наборов программных тестов. В одиночном Minecraft Валера сохранил маршрут, полностью перезапустил клиент и повторно проверил все три сохранённых перехода, достигнув цели с полным здоровьем. Серверная память и адаптивный посев ещё требуют испытаний.
 - **0.9.28-test:** ограниченный поиск более длинного безопасного обхода после отказа короткого маршрута, с сохранением цели. Пройдены 12 наборов программных тестов (включая синтетические обходы до 12 шагов). В локальной игре подтверждены маршрут и полный цикл фермы: 6 сборов, 6 пересадок, 13 предметов в сундуке, возвращение с полным здоровьем, без неподтверждённых действий. Исправление постоянной памяти маршрутов продолжается.
 - **0.9.27-test:** преждевременное прерывание навигации исправлено; локальный цикл фермы завершён с одной неподтверждённой операцией.
 - **0.9.26-test:** прототип постоянной памяти маршрутов, снабжение едой, восстановление задач и исправления фермы; сокращены лишние повторные попытки.
