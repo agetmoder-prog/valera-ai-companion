@@ -2,7 +2,26 @@
 
 > **Early development · Minecraft Java Edition 26.3 · Fabric**
 
-[Українська](#українська) · [English](#english) · [Русский](#русский)
+[English](#english) · [Українська](#українська) · [Русский](#русский)
+
+## English
+
+**Valera Development** is an experimental AI-powered Minecraft Java Edition 26.3 mod for Fabric. The aim is an autonomous companion that can explore, remember routes, gather resources, craft, build, farm, and recover from mistakes.
+
+**Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
+
+### Development log
+- **0.9.30-test:** experimental shortage-aware planting accounts for stocks, growing crops and seed reserves, falling back to the original crop when evidence is incomplete. Fifteen software test suites passed. In a private Minecraft world with the seasons mod enabled: four harvests, four replants, three verified crop substitutions, twelve items stored, return at full health and no unverified actions. Enabled only on the local test fixture; all-season and multiplayer compatibility are not yet validated.
+- **0.9.29-test:** fixed persistent route storage on Windows, with isolated world identities. Thirteen software test suites passed. A private Minecraft world test confirmed that Valera saved a route, fully restarted the client, and revalidated all three historical steps while reaching the goal at full health. Multiplayer persistence and adaptive planting are not yet validated.
+- **0.9.28-test:** bounded safe detour search after a failed short route, retaining the original goal. Twelve software test suites passed (including synthetic detours up to twelve steps). In a private Minecraft world: a known route and full farm cycle passed—six harvests, six replants, thirteen items stored, full health, no unverified actions. Persistent route memory is still being corrected.
+- **0.9.27-test:** premature navigation cancellation addressed; a local farm cycle completed with one unverified action.
+- **0.9.26-test:** prototype persistent route memory, food supply, task recovery and farm fixes; reduced unnecessary retries. Gameplay validation continues.
+- **0.9.25-test:** navigation memory tested on a repeated in-game route; unreachable target handling identified for improvement.
+- **0.9.24:** local harvest, replanting and chest storage verified; construction, mining, feeding and death recovery tested separately.
+
+Compatibility with individual mods is being tested. No universal compatibility is claimed. Star or Watch this repository to follow the project.
+
+---
 
 ## Українська
 
@@ -64,25 +83,6 @@ Valera — експериментальний мод-помічник для Min
 ## Як стежити за проєктом
 
 Натисніть **Star** або **Watch**, щоб стежити за оновленнями. Публічні релізи не анонсовані: спочатку стабільність і реальні випробування, потім доступ до мода.
-
----
-
-## English
-
-**Valera Development** is an experimental AI-powered Minecraft Java Edition 26.3 mod for Fabric. The aim is an autonomous companion that can explore, remember routes, gather resources, craft, build, farm, and recover from mistakes.
-
-**Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
-
-### Development log
-- **0.9.30-test:** experimental shortage-aware planting accounts for stocks, growing crops and seed reserves, falling back to the original crop when evidence is incomplete. Fifteen software test suites passed. In a private Minecraft world with the seasons mod enabled: four harvests, four replants, three verified crop substitutions, twelve items stored, return at full health and no unverified actions. Enabled only on the local test fixture; all-season and multiplayer compatibility are not yet validated.
-- **0.9.29-test:** fixed persistent route storage on Windows, with isolated world identities. Thirteen software test suites passed. A private Minecraft world test confirmed that Valera saved a route, fully restarted the client, and revalidated all three historical steps while reaching the goal at full health. Multiplayer persistence and adaptive planting are not yet validated.
-- **0.9.28-test:** bounded safe detour search after a failed short route, retaining the original goal. Twelve software test suites passed (including synthetic detours up to twelve steps). In a private Minecraft world: a known route and full farm cycle passed—six harvests, six replants, thirteen items stored, full health, no unverified actions. Persistent route memory is still being corrected.
-- **0.9.27-test:** premature navigation cancellation addressed; a local farm cycle completed with one unverified action.
-- **0.9.26-test:** prototype persistent route memory, food supply, task recovery and farm fixes; reduced unnecessary retries. Gameplay validation continues.
-- **0.9.25-test:** navigation memory tested on a repeated in-game route; unreachable target handling identified for improvement.
-- **0.9.24:** local harvest, replanting and chest storage verified; construction, mining, feeding and death recovery tested separately.
-
-Compatibility with individual mods is being tested. No universal compatibility is claimed. Star or Watch this repository to follow the project.
 
 ---
 
