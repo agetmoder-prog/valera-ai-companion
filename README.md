@@ -1,2 +1,80 @@
-# valera-development
-Valera — autonomous Minecraft assistant. Public development journal and patch notes only. No mod downloads or source code yet.
+# Valera Development — Minecraft AI Companion
+
+> **Early development · Minecraft Java Edition 26.3 · Fabric**
+
+[Українська](#українська) · [English](#english) · [Русский](#русский)
+
+## Українська
+
+Valera — експериментальний мод-помічник для Minecraft Java Edition 26.3 на Fabric. Мета проєкту — навчити ігрового персонажа самостійно планувати завдання, орієнтуватися у світі, добувати ресурси, будувати та доглядати за фермою.
+
+**Статус:** активна розробка та закриті випробування. Репозиторій містить лише журнал розробки. Мод, завантаження та вихідний код поки недоступні.
+
+## Сумісність
+
+Цільова платформа: Minecraft Java Edition 26.3, Fabric. Внутрішні випробування включають навігацію, рецепти та відновлення інвентарю з іншими модами; остаточний список сумісності ще не опубліковано.
+
+## Напрями розвитку
+
+- 🧭 Навігація та пам’ять перевірених маршрутів
+- 🌱 Фермерство, збір і повторна посадка
+- 🛠️ Видобуток ресурсів, крафт і будівництво
+- 🍞 Виживання, самостійне забезпечення їжею та відновлення
+- 🧠 Планування завдань і пошук альтернатив після невдач
+
+## Журнал розробки
+
+### 0.9.27-test · 23 грудня 2026
+- Виправлено помилку передчасного скасування руху після переходу на наступну клітинку.
+- Додано регресійні перевірки підтвердження позиції, обмеженого очікування та небезпечних умов.
+- Програмні перевірки пройдено; живе випробування триває.
+
+### 0.9.26-test · 23 грудня 2026
+- Додано прототип постійної пам’яті маршрутів і повторної перевірки збережених переходів.
+- Підготовлено ланцюжки пошуку їжі, відновлення будівельного завдання й обслуговування ферми.
+- Усунуто зайві повтори при недосяжній цілі. Повна автономність ще перевіряється.
+
+### 0.9.25-test · 23 грудня 2026
+- Підключено навігацію з пам’яттю попередніх переходів.
+- У локальній грі підтверджено повторний прохід до відомої точки.
+- Виявлено помилку надмірного пошуку на недосяжному маршруті.
+
+### 0.9.24 · 23 грудня 2026
+- Перевірено збір урожаю, повторну посадку та складання надлишку в сундук.
+- Продовжено випробування будівництва, видобутку, їжі та відновлення після смерті.
+
+## Як стежити за проєктом
+
+Натисніть **Star** або **Watch**, щоб стежити за оновленнями. Публічні релізи не анонсовані: спочатку стабільність і реальні випробування, потім доступ до мода.
+
+---
+
+## English
+
+**Valera Development** is an experimental AI-powered Minecraft Java Edition 26.3 mod for Fabric. The aim is an autonomous companion that can explore, remember routes, gather resources, craft, build, farm, and recover from mistakes.
+
+**Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
+
+### Development log
+- **0.9.27-test:** addressed a premature navigation cancellation; regression tests passed, in-game verification pending.
+- **0.9.26-test:** prototype persistent route memory, food supply, task recovery and farm fixes; reduced unnecessary retries. Gameplay validation continues.
+- **0.9.25-test:** navigation memory tested on a repeated in-game route; unreachable target handling identified for improvement.
+- **0.9.24:** local harvest, replanting and chest storage verified; construction, mining, feeding and death recovery tested separately.
+
+Compatibility with individual mods is being tested. No universal compatibility is claimed. Star or Watch this repository to follow the project.
+
+---
+
+## Русский
+
+**Valera Development** — экспериментальный мод-помощник для Minecraft Java Edition 26.3 (Fabric). Цель — автономный игровой персонаж, способный исследовать мир, запоминать маршруты, добывать ресурсы, крафтить, строить, вести ферму и восстанавливаться после ошибок.
+
+**Статус:** активная разработка, закрытые испытания. Этот репозиторий содержит только журнал разработки; скачивание мода и исходный код пока недоступны.
+
+### Журнал изменений
+- **0.9.27-test:** исправлено преждевременное прерывание навигации; программные тесты пройдены, живая проверка впереди.
+- **0.9.26-test:** прототип постоянной памяти маршрутов, снабжение едой, восстановление задач и исправления фермы; сокращены лишние повторные попытки.
+- **0.9.25-test:** проверен повторный проход по знакомому маршруту; обнаружена проблема недостижимых целей.
+- **0.9.24:** локально подтверждены сбор урожая, пересадка и сдача в сундук; отдельно проверялись стройка, добыча, питание и возрождение.
+
+Совместимость с другими модами проверяется. Следите за развитием через Star или Watch.
