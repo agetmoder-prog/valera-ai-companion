@@ -11,6 +11,7 @@
 **Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
 
 ### Development log
+- **0.9.31-test:** fixed multiplayer hotbar exhaustion by moving ordinary items into free inventory slots and waiting for server confirmation. Sixteen software test suites passed. A live survival server test confirmed a full hotbar was freed and farming continued to 28 harvests and 18 replants without unverified actions. Sugar cane routing, preservation of task progress and final chest delivery remain under investigation.
 - **0.9.30-test:** experimental shortage-aware planting accounts for stocks, growing crops and seed reserves, falling back to the original crop when evidence is incomplete. Fifteen software test suites passed. In a private Minecraft world with the seasons mod enabled: four harvests, four replants, three verified crop substitutions, twelve items stored, return at full health and no unverified actions. Enabled only on the local test fixture; all-season and multiplayer compatibility are not yet validated.
 - **0.9.29-test:** fixed persistent route storage on Windows, with isolated world identities. Thirteen software test suites passed. A private Minecraft world test confirmed that Valera saved a route, fully restarted the client, and revalidated all three historical steps while reaching the goal at full health. Multiplayer persistence and adaptive planting are not yet validated.
 - **0.9.28-test:** bounded safe detour search after a failed short route, retaining the original goal. Twelve software test suites passed (including synthetic detours up to twelve steps). In a private Minecraft world: a known route and full farm cycle passed—six harvests, six replants, thirteen items stored, full health, no unverified actions. Persistent route memory is still being corrected.
@@ -42,6 +43,12 @@ Valera — експериментальний мод-помічник для Min
 - 🧠 Планування завдань і пошук альтернатив після невдач
 
 ## Журнал розробки
+
+### 0.9.31-test · 23 грудня 2026
+
+- Виправлено заповнення хотбару в мережевій грі: звичайні предмети переміщуються у вільні слоти інвентарю з підтвердженням сервера.
+- Пройдено 16 наборів програмних тестів. На реальному сервері виживання Валера звільнив хотбар і продовжив ферму: 28 зборів і 18 повторних посадок без непідтверджених дій.
+- Маршрут до тростини, збереження прогресу й остаточна здача урожаю ще потребують виправлень.
 
 ### 0.9.30-test · 23 грудня 2026
 
@@ -93,6 +100,7 @@ Valera — експериментальний мод-помічник для Min
 **Статус:** активная разработка, закрытые испытания. Этот репозиторий содержит только журнал разработки; скачивание мода и исходный код пока недоступны.
 
 ### Журнал изменений
+- **0.9.31-test:** исправлено переполнение хотбара в сетевой игре: обычные предметы перемещаются в свободные слоты инвентаря с подтверждением сервера. Пройдены 16 наборов программных тестов. На реальном сервере выживания Валера освободил хотбар и продолжил ферму: 28 сборов и 18 пересадок без неподтверждённых действий. Маршрут к тростнику, сохранение прогресса и окончательная сдача урожая ещё требуют исправлений.
 - **0.9.30-test:** экспериментальный посев по дефициту учитывает запасы, растущие культуры и резерв семян; при неполных данных восстанавливает прежнюю культуру. Пройдены 15 наборов программных тестов. В одиночной игре с включённым модом сезонов: 4 сбора, 4 посадки, 3 подтверждённые замены культур, 12 предметов в сундуке, возвращение с полным здоровьем без неподтверждённых действий. Режим включён лишь на локальном полигоне; все сезоны и сетевой режим ещё не проверены.
 - **0.9.29-test:** исправлено постоянное хранение маршрутов на Windows с разделением памяти миров. Пройдены 13 наборов программных тестов. В одиночном Minecraft Валера сохранил маршрут, полностью перезапустил клиент и повторно проверил все три сохранённых перехода, достигнув цели с полным здоровьем. Серверная память и адаптивный посев ещё требуют испытаний.
 - **0.9.28-test:** ограниченный поиск более длинного безопасного обхода после отказа короткого маршрута, с сохранением цели. Пройдены 12 наборов программных тестов (включая синтетические обходы до 12 шагов). В локальной игре подтверждены маршрут и полный цикл фермы: 6 сборов, 6 пересадок, 13 предметов в сундуке, возвращение с полным здоровьем, без неподтверждённых действий. Исправление постоянной памяти маршрутов продолжается.
