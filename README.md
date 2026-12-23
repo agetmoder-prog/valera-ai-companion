@@ -11,6 +11,9 @@
 **Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
 
 ### Development log
+- **0.9.34-test:** added scoped tracking of dropped sugar cane and safe dry pickup approaches; wet drops are excluded from movement targets. Twenty software test suites passed. In live multiplayer, after opening the greenhouse door, Valera completed 29 harvests, 19 replants and deposited 68 items with full health and no unverified crop actions. A separate live cane test confirmed that a water-bound drop was identified and skipped safely. Full cane-row collection, dry-drop pickup and automatic door handling are not yet validated.
+- **0.9.33-test:** bounded row traversal preserves the lower cane stems and proceeds past individually inaccessible targets. Eighteen software suites passed. Live testing preserved all 19 bases, but pickup receipts failed and the chest count did not increase; work continued on drop tracking.
+- **0.9.32-test:** multiplayer farm recovery preserves the active job and receipts across a bounded passive interruption rather than restarting it. Seventeen software suites passed; a live test confirmed one cane deposited after recovery, not a complete row.
 - **0.9.31-test:** fixed multiplayer hotbar exhaustion by moving ordinary items into free inventory slots and waiting for server confirmation. Sixteen software test suites passed. A live survival server test confirmed a full hotbar was freed and farming continued to 28 harvests and 18 replants without unverified actions. Sugar cane routing, preservation of task progress and final chest delivery remain under investigation.
 - **0.9.30-test:** experimental shortage-aware planting accounts for stocks, growing crops and seed reserves, falling back to the original crop when evidence is incomplete. Fifteen software test suites passed. In a private Minecraft world with the seasons mod enabled: four harvests, four replants, three verified crop substitutions, twelve items stored, return at full health and no unverified actions. Enabled only on the local test fixture; all-season and multiplayer compatibility are not yet validated.
 - **0.9.29-test:** fixed persistent route storage on Windows, with isolated world identities. Thirteen software test suites passed. A private Minecraft world test confirmed that Valera saved a route, fully restarted the client, and revalidated all three historical steps while reaching the goal at full health. Multiplayer persistence and adaptive planting are not yet validated.
@@ -43,6 +46,22 @@ Valera — експериментальний мод-помічник для Min
 - 🧠 Планування завдань і пошук альтернатив після невдач
 
 ## Журнал розробки
+
+### 0.9.34-test · 23 грудня 2026
+
+- Додано відстеження випавшої тростини та безпечні сухі підходи; предмети у воді не є ціллю руху. Пройдено 20 наборів програмних тестів.
+- На сервері після відкриття дверей теплиці: 29 зборів, 19 пересадок, 68 предметів у скрині, повне здоров’я, без непідтверджених дій з культурами.
+- Окремий живий тест підтвердив виявлення та безпечний пропуск дропа у воді. Повний збір ряду, підбір сухого дропа й автоматичне відкриття дверей ще не підтверджені.
+
+### 0.9.33-test · 23 грудня 2026
+
+- Обмежений обхід ряду з пропуском недоступних стебел і збереженням нижніх основ. Пройдено 18 наборів програмних тестів.
+- У живій грі збережено всі 19 основ, але підбір врожаю не підтверджено й запас у скрині не збільшився.
+
+### 0.9.32-test · 23 грудня 2026
+
+- Збереження активної задачі й обліку після обмеженої пасивної паузи замість перезапуску ферми. Пройдено 17 наборів програмних тестів.
+- На сервері після відновлення підтверджено здачу однієї тростини; повний ряд ще не пройдено.
 
 ### 0.9.31-test · 23 грудня 2026
 
@@ -100,6 +119,9 @@ Valera — експериментальний мод-помічник для Min
 **Статус:** активная разработка, закрытые испытания. Этот репозиторий содержит только журнал разработки; скачивание мода и исходный код пока недоступны.
 
 ### Журнал изменений
+- **0.9.34-test:** отслеживание выпавшего тростника и безопасных сухих подходов, предметы в воде исключены из целей движения. Пройдены 20 наборов программных тестов. На сервере после открытия двери теплицы: 29 сборов, 19 пересадок, 68 предметов в сундуке, полное здоровье, без неподтверждённых действий с культурами. Отдельный живой тест подтвердил безопасный пропуск дропа в воде. Полный ряд, подбор сухого дропа и автоматическое открытие дверей пока не подтверждены.
+- **0.9.33-test:** ограниченный обход ряда с пропуском недоступных стеблей, сохранение нижних оснований. Пройдены 18 наборов программных тестов. В живой игре сохранены все 19 оснований, но подбор не подтверждён и запас в сундуке не вырос.
+- **0.9.32-test:** сохранение задачи и учёта при ограниченной пассивной паузе вместо перезапуска фермы. Пройдены 17 наборов программных тестов; на сервере подтверждена сдача одного тростника после восстановления, но не полного ряда.
 - **0.9.31-test:** исправлено переполнение хотбара в сетевой игре: обычные предметы перемещаются в свободные слоты инвентаря с подтверждением сервера. Пройдены 16 наборов программных тестов. На реальном сервере выживания Валера освободил хотбар и продолжил ферму: 28 сборов и 18 пересадок без неподтверждённых действий. Маршрут к тростнику, сохранение прогресса и окончательная сдача урожая ещё требуют исправлений.
 - **0.9.30-test:** экспериментальный посев по дефициту учитывает запасы, растущие культуры и резерв семян; при неполных данных восстанавливает прежнюю культуру. Пройдены 15 наборов программных тестов. В одиночной игре с включённым модом сезонов: 4 сбора, 4 посадки, 3 подтверждённые замены культур, 12 предметов в сундуке, возвращение с полным здоровьем без неподтверждённых действий. Режим включён лишь на локальном полигоне; все сезоны и сетевой режим ещё не проверены.
 - **0.9.29-test:** исправлено постоянное хранение маршрутов на Windows с разделением памяти миров. Пройдены 13 наборов программных тестов. В одиночном Minecraft Валера сохранил маршрут, полностью перезапустил клиент и повторно проверил все три сохранённых перехода, достигнув цели с полным здоровьем. Серверная память и адаптивный посев ещё требуют испытаний.
