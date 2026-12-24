@@ -1,5 +1,14 @@
 # Valera Development — Minecraft AI Companion
 
+## Latest update / Останнє оновлення / Последнее обновление
+
+**R13–R14 integration tests · 24 Dec 2026**
+
+- **English:** F9 neon UI, 14 individual permissions, and exact/equivalent/adaptive construction material modes. R14 passes protected coordinates to the navigation planner before movement. 165 module checks (14 new navigation checks) and 40 new conversational-phrase checks passed. Supported tasks accept ordinary Ukrainian and Russian phrases locally; arbitrary AI planning is not yet supported. A signed status exchange was verified in a private local world; full R14 route completion and GUI rendering remain under test.
+- **Українська:** неонова тема F9, 14 окремих дозволів і три режими матеріалів будівництва. R14 враховує захищені координати під час планування маршруту. Пройдено 165 перевірок модуля (14 нових навігаційних) та 40 нових перевірок розмовних фраз. Підтримувані задачі приймаються звичайними українськими й російськими фразами локально; універсальне планування ШІ ще не реалізовано. Підписаний статус підтверджено в локальній тестовій копії; повний маршрут R14 та вигляд GUI ще перевіряються.
+- **Русский:** неоновая тема F9, 14 отдельных разрешений и три режима строительных материалов. R14 учитывает защищённые координаты при поиске пути. Пройдены 165 проверок модуля (14 новых навигационных) и 40 новых проверок разговорных фраз. Поддерживаемые задачи принимаются обычными русскими и украинскими фразами локально; универсальное планирование ИИ пока не реализовано. Подписанный статус подтверждён в локальной тестовой копии, полное прохождение маршрута R14 и отображение GUI ещё проверяются.
+
+
 > **Early development · Minecraft Java Edition 26.3 · Fabric**
 
 [English](#english) · [Українська](#українська) · [Русский](#русский)
