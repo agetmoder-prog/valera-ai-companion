@@ -1,4 +1,46 @@
-# Valera Development — Minecraft AI Companion
+<div align="center">
+  <img src="assets/banner.svg" alt="Valera AI Companion — Minecraft Java 26.3, Fabric, closed development" width="100%" />
+</div>
+
+# Valera AI Companion
+
+<div align="center">
+
+**An intelligent Minecraft teammate · Розумний напарник у Minecraft · Умный напарник в Minecraft**
+
+[English](#english) · [Українська](#українська) · [Русский](#русский)
+
+[Latest update](#latest-update--останнє-оновлення--последнее-обновление) · [Development history](#development-log)
+
+</div>
+
+| 🎮 Platform | 🧩 Mod loader | 🔷 Development stage |
+| :---: | :---: | :---: |
+| Minecraft Java 26.3 | Fabric | Closed testing · R27–R28 verified, R29 in development |
+
+> [!NOTE]
+> **Public development journal only.** The mod, source code and downloads are not available yet.
+> **Лише публічний журнал розробки.** Мод і вихідний код поки недоступні.
+> **Только публичный журнал разработки.** Мод и исходный код пока недоступны.
+
+## ✨ Project at a glance / Про проєкт / О проекте
+
+| 6,454 | 4,222 | 20/20 |
+| :---: | :---: | :---: |
+| Catalogued items & blocks | Loaded recipes | Health at the verified mining milestone |
+
+| Capability / Можливість / Возможность | Test status / Статус |
+| --- | --- |
+| ⛏️ Mining, crafting & return / Шахта, крафт і повернення / Шахта, крафт и возвращение | ✅ Diamond pickaxe verified in an isolated Peaceful test |
+| 🛏️ Survival & bed / Виживання і сон / Выживание и сон | ✅ Bed, sleep, furnace and torches verified in-game |
+| 📚 Item knowledge / Каталог предметів / Каталог предметов | ✅ Runtime registry and live lookups verified |
+| 🌱 Farming / Фермерство / Фермерство | 🔶 Live milestones verified; further work continues |
+| 🧭 F9 task chains / Ланцюжки задач / Цепочки задач | 🛠️ In development; integrated live test pending |
+| 🛡️ Multiplayer autonomy / Автономність на сервері / Автономность на сервере | 🛠️ Not yet fully verified |
+
+**Development philosophy:** ordinary in-game actions, verifiable inventory and world receipts, configurable permissions, and transparent reporting of partial results. The aim is a companion that works with the player, not a replacement for the player.
+
+---
 
 ## Latest update / Останнє оновлення / Последнее обновление
 
@@ -23,7 +65,7 @@
 
 ## English
 
-**Valera Development** is an experimental AI-powered Minecraft Java Edition 26.3 mod for Fabric. The aim is an autonomous companion that can explore, remember routes, gather resources, craft, build, farm, and recover from mistakes.
+**Valera AI Companion** is an experimental AI-powered Minecraft Java Edition 26.3 mod for Fabric. The aim is an autonomous companion that can explore, remember routes, gather resources, craft, build, farm, and recover from mistakes.
 
 **Status:** active development, closed testing. This repository contains development notes only. No mod binaries, source code or public releases are available.
 
@@ -131,7 +173,7 @@ Valera — експериментальний мод-помічник для Min
 
 ## Русский
 
-**Valera Development** — экспериментальный мод-помощник для Minecraft Java Edition 26.3 (Fabric). Цель — автономный игровой персонаж, способный исследовать мир, запоминать маршруты, добывать ресурсы, крафтить, строить, вести ферму и восстанавливаться после ошибок.
+**Valera AI Companion** — экспериментальный мод-помощник для Minecraft Java Edition 26.3 (Fabric). Цель — автономный игровой персонаж, способный исследовать мир, запоминать маршруты, добывать ресурсы, крафтить, строить, вести ферму и восстанавливаться после ошибок.
 
 **Статус:** активная разработка, закрытые испытания. Этот репозиторий содержит только журнал разработки; скачивание мода и исходный код пока недоступны.
 
