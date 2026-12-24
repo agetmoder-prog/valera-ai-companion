@@ -4,6 +4,8 @@
 
 # Valera AI Companion
 
+**Developer / Розробник / Разработчик: serqn**
+
 <div align="center">
 
 **An intelligent Minecraft teammate · Розумний напарник у Minecraft · Умный напарник в Minecraft**
