@@ -18,7 +18,7 @@
 
 | 🎮 Platform | 🧩 Mod loader | 🔷 Development stage |
 | :---: | :---: | :---: |
-| Minecraft Java 26.3 | Fabric | Closed testing · R27–R28 verified, R29 in development |
+| Minecraft Java 26.3 | Fabric | Closed testing · R29–R32 test milestones |
 
 > [!NOTE]
 > **Public development journal only.** The mod, source code and downloads are not available yet.
@@ -36,8 +36,8 @@
 | ⛏️ Mining, crafting & return / Шахта, крафт і повернення / Шахта, крафт и возвращение | ✅ Diamond pickaxe verified in an isolated Peaceful test |
 | 🛏️ Survival & bed / Виживання і сон / Выживание и сон | ✅ Bed, sleep, furnace and torches verified in-game |
 | 📚 Item knowledge / Каталог предметів / Каталог предметов | ✅ Runtime registry and live lookups verified |
-| 🌱 Farming / Фермерство / Фермерство | 🔶 Live milestones verified; further work continues |
-| 🧭 F9 task chains / Ланцюжки задач / Цепочки задач | 🛠️ In development; integrated live test pending |
+| 🌱 Farming / Фермерство / Фермерство | 🔶 39 fixture mechanics verified; worker integration tests continue |
+| 🧭 F9 task chains / Ланцюжки задач / Цепочки задач | ✅ Signed queue verified; R32 GUI tested with historical replay |
 | 🛡️ Multiplayer autonomy / Автономність на сервері / Автономность на сервере | 🛠️ Not yet fully verified |
 
 **Development philosophy:** ordinary in-game actions, verifiable inventory and world receipts, configurable permissions, and transparent reporting of partial results. The aim is a companion that works with the player, not a replacement for the player.
@@ -45,6 +45,16 @@
 ---
 
 ## Latest update / Останнє оновлення / Последнее обновление
+
+**R29–R32 · 25 Dec 2026 — Farm Intelligence & Smart F9**
+
+- **English:** R29–R30 verified signed multi-step execution, pause/resume/STOP, exact transfers into registered double chests, and ordinary smelting of five earned iron ingots. The local Ukrainian/Russian lexicon contains 115,992 alias associations across 6,454 registry entries. R31 validated 39 distinct crop-handling mechanisms in isolated in-game fixtures; all 39 have candidate adapters, while combined worker validation continues. Greenhouse tests confirmed entrance/exit, mature-only harvesting, exact replanting, seed borrowing and protection of glass, fences, irrigation and all 19 cane bases. One live cycle yielded 6 cabbages, 32 peppers, 11 tomatoes and 2 wheat; health remained 20/20. Wet or inaccessible drops are not falsely credited. R32 introduces a Russian glass-style F9 dashboard with Inter, original icons, action-specific search, a visual task chain, permissions, diagnostics, farm reports and a deficit calculator. R32C passed 412 software checks. The calculator and optimizer rendered in actual Minecraft using authenticated historical inventory/report replay; the optimizer proposed crafting torches before depositing them, reducing a known deficit from 1 to 0 without adding actions. Live-current planner/worker integration and production multiplayer deployment remain under test. No downloads or source code are released.
+- **Українська:** R29–R30 наживо підтвердили підписані багатокрокові задачі, паузу/продовження/STOP, точне складання предметів у зареєстровану подвійну скриню та звичайну переплавку п’яти добутих залізних злитків. Українсько-російський словник містить 115 992 зв’язки варіантів назв для 6 454 реєстрових записів. На ізольованому полігоні R31 перевірено 39 різних механік збору рослин; для всіх є адаптери-кандидати, комплексна перевірка виконавця триває. У теплиці підтверджено вхід/вихід, збір стиглих культур, точну пересадку, позичання насіння й захист скла, огорожі, зрошення та всіх 19 основ тростини. Один живий цикл дав 6 капустин, 32 перці, 11 помідорів і 2 пшениці при здоров’ї 20/20. Недоступні або мокрі предмети не зараховуються без підбору. R32 має російськомовний скляний F9 з Inter, власними іконками, пошуком за діями, візуальним ланцюжком, дозволами, діагностикою, звітом ферми й калькулятором дефіциту. R32C пройшов 412 програмних перевірок. Калькулятор і оптимізатор відображалися в реальному Minecraft за підписаними архівними даними; крафт факелів перед складанням зменшив відомий дефіцит із 1 до 0 без додавання дій. Жива інтеграція планувальника з поточним інвентарем і мережеве розгортання ще тестуються. Код і мод не публікуються.
+- **Русский:** R29–R30 подтвердили в игре подписанные многошаговые задачи, паузу/продолжение/STOP, точное размещение предметов в зарегистрированном двойном сундуке и обычную переплавку пяти добытых железных слитков. Русско-украинский словарь содержит 115 992 связи вариантов названий для 6 454 реестровых записей. В изолированном игровом полигоне R31 проверены 39 различных механик сбора растений; для всех есть адаптеры-кандидаты, комплексные испытания исполнителя продолжаются. В теплице подтверждены вход/выход, сбор зрелых культур, точная пересадка, заимствование семян и защита стекла, ограждений, полива и всех 19 оснований тростника. Один живой цикл дал 6 капуст, 32 перца, 11 помидоров и 2 пшеницы при здоровье 20/20. Недоступные и мокрые предметы не засчитываются без подбора. R32 представляет русскоязычную стеклянную панель F9 с Inter, собственными иконками, поиском по действиям, визуальной цепочкой, разрешениями, диагностикой, отчётами фермы и калькулятором дефицита. R32C прошёл 412 программных проверок. Калькулятор и оптимизатор отображались в реальном Minecraft с подписанными архивными данными; крафт факелов перед передачей в сундук снизил известный дефицит с 1 до 0 без добавления действий. Живая интеграция планировщика с текущим инвентарём и сетевое развёртывание пока тестируются. Код и мод не публикуются.
+
+---
+
+### Previous milestone / Попередня віха / Предыдущий этап
 
 **R27–R28 · 25 Dec 2026 — mining milestone & item knowledge**
 
